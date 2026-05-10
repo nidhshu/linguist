@@ -7286,6 +7286,14 @@ Shen:
   tm_scope: source.shen
   ace_mode: text
   language_id: 348
+Skev:
+  type: programming
+  color: "#FF7B72"
+  extensions:
+    - ".skev"
+  tm_scope: source.skev
+  ace_mode: text
+  language_id: 0
 Sieve:
   type: programming
   tm_scope: source.sieve
